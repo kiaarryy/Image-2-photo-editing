@@ -6,6 +6,7 @@ Agent-driven AI photo editing framework for mixed personal photo sets: travel/li
 
 - `skills/`: project-local Codex skills for automated routing, creator-inspired style selection, and style-specific retouching.
 - `docs/photo-editing-skill-framework.md`: operating workflow and category map.
+- `docs/ai-photo-style-library-2026.md`: researched 2026 AI drawing, social editing, and photography style library for retouching prompts.
 - `scripts/make_photo_batch_plan.py`: non-destructive run/manifest generator.
 - `scripts/copy_generated_image_to_run.py`: copies generated images from Codex's temporary cache into the project run output.
 - `AGENT.md`: project agent workflow guide.
@@ -64,3 +65,5 @@ Codex's default generated-image folder is treated as temporary cache only.
 ## Style Archetypes
 
 The project does not copy a living creator exactly. It translates public creator/tutorial patterns into reusable archetypes such as `warm-travel-editorial`, `cinematic-social-portrait`, `streetwear-sports-fit`, `commercial-sneaker-hero`, and `dynamic-product-campaign`.
+
+The 2026 researched style refresh is documented at `E:\VISUAL_code\image-2\docs\ai-photo-style-library-2026.md` and expanded into prompt-ready archetypes in `E:\VISUAL_code\image-2\skills\auto-photo-editing-pipeline\references\style-archetypes.md`.

@@ -28,6 +28,12 @@ For full drop-folder execution, use `auto-photo-editing-pipeline` first. This ro
 Use the uploaded image as the reference photo. Preserve the same person identity if visible, natural body proportions, pose direction, outfit identity, shoe design, logos/crests/text that already exist, and the original photo's believable physical structure. Improve lighting, composition, background cleanliness, color grade, texture, sharpness, and editorial finish while keeping the result photorealistic.
 ```
 
+For the `doodle-gesture-sketch` archetype, replace the photorealistic finish requirement with a non-photoreal style-transfer constraint:
+
+```text
+Use the uploaded image as the source subject. Preserve the recognizable outfit/product identity, shoe shape/colorway, logo placement if readable, pose direction, and major silhouette. Convert the image into a doodle gesture sketch with quick contour marks, loose deformation, repeated searching lines, uneven line weight, broken dry-brush gaps, draft construction marks, playful exaggeration, and rhythmic hand-drawn clutter. Infer suitable motion cues, scene symbols, or graphic marks from the subject. Do not aim for realism.
+```
+
 5. Add a creator/social-media style archetype from `../auto-photo-editing-pipeline/references/style-archetypes.md`.
 6. Add route-specific prompt blocks from the selected skill.
 7. Add negatives for every image:
@@ -57,8 +63,19 @@ No extra limbs, no distorted hands or feet, no warped shoes, no changed logos or
 | Fashion portrait retouch | `fashion-portrait-retouch` |
 | Sport action editorial | `sports-editorial-action` |
 | Sport outfit / streetwear fit | `streetwear-sports-fit` |
+| Doodle gesture sketch | `doodle-gesture-sketch` |
 | Sneaker product hero | `commercial-sneaker-hero` |
 | Graphic product campaign | `dynamic-product-campaign` |
+| Mobile candid social photo | `authentic-mobile-candid` |
+| Grounded cinematic story frame | `cinematic-story-frame` |
+| Imperfect film memory | `imperfect-film-memory` |
+| Identity editorial portrait | `identity-editorial-portrait` |
+| Cohesive narrative photo series | `narrative-photo-series` |
+| Tactile product detail | `tactile-sensory-product` |
+| Hyperreal AI campaign | `hyperreal-ai-campaign` |
+| Scrapbook journal collage | `scrapbook-journal-collage` |
+| Motion energy still photo | `motion-still-energy` |
+| Playful character poster | `playful-character-poster` |
 
 ## Quality Gate
 
