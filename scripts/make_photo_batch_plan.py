@@ -29,6 +29,14 @@ DEFAULT_STYLE_ARCHETYPES = {
     "sneaker_product": "commercial-sneaker-hero",
 }
 
+NON_PHOTOREAL_STYLE_ARCHETYPES = {
+    "doodle-gesture-sketch": (
+        "quick contour marks, loose deformation, repeated searching lines, uneven "
+        "line weight, broken dry-brush gaps, draft construction marks, playful "
+        "exaggeration, and rhythmic hand-drawn clutter"
+    )
+}
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
@@ -132,11 +140,17 @@ For agent-driven runs, inspect each image visually, then fill `visual_summary`, 
 
 {chr(10).join(f"- `{category}` -> `{style}`" for category, style in DEFAULT_STYLE_ARCHETYPES.items())}
 
+## Non-Photoreal Style Archetypes
+
+{chr(10).join(f"- `{style}` -> {description}" for style, description in NON_PHOTOREAL_STYLE_ARCHETYPES.items())}
+
 ## Universal Preservation Block
 
 ```text
 Use the uploaded image as the reference photo. Preserve the same person identity if visible, natural body proportions, pose direction, outfit identity, shoe design, logos/crests/text that already exist, and the original photo's believable physical structure. Improve lighting, composition, background cleanliness, color grade, texture, sharpness, and editorial finish while keeping the result photorealistic.
 ```
+
+For `doodle-gesture-sketch`, replace the photorealistic finish requirement with: preserve recognizable outfit/product identity, shoe shape/colorway, logo placement if readable, pose direction, and major silhouette; convert the subject into a quick hand-drawn doodle gesture sketch with loose deformation and expressive draft lines.
 
 ## Universal Negative Prompt
 

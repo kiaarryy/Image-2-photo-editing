@@ -27,3 +27,32 @@ Retrieved 2026-05-21. Use these as public grounding signals, not as exact imitat
 ## Style Archetype Link
 
 Use `E:\VISUAL_code\image-2\skills\auto-photo-editing-pipeline\references\style-archetypes.md` to convert these source signals into reusable prompt blocks.
+
+## 2026 AI and Photography Trend Refresh
+
+Retrieved 2026-06-13. These sources were converted into generic project archetypes, not exact creator or photographer imitation.
+
+- OpenAI's GPT Image prompting guide emphasizes production-quality visuals, photorealism, identity preservation, reliable text rendering, edits, and multi-image workflows: https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide
+- OpenAI's image generation docs ground image editing in explicit image/mask workflows and input preservation constraints: https://developers.openai.com/api/docs/guides/image-generation
+- Midjourney's Image Prompts docs frame reference images as guidance for content, composition, and color, with text used to specify missing details: https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts
+- Adobe's 2026 Creative Trends report points to authentic storytelling, intentional AI use, sensory/tactile visual detail, and imaginative worlds: https://business.adobe.com/resources/creative-trends-report.html
+- Adobe Firefly's 2026 trend guide highlights realism over perfection, AI as a collaborator, human-centric aesthetics, and generative editing/expansion: https://www.adobe.com/uk/products/firefly/discover/ai-image-generation-trends.html
+- TechRepublic's 2026 viral AI editing roundup identifies imperfect film, character/toy transformations, cinematic time travel, movie posters, scrapbook collages, motion effects, Y2K camcorder looks, and character-consistency storytelling: https://www.techrepublic.com/article/news-ai-photo-editing-trends-2026/
+- Envato's 2026 photography trends emphasize cinematic photography, candid/authentic photography, mobile-first framing, and social-feed consumption: https://elements.envato.com/learn/photography-trends
+- PetaPixel's Aftershoot-based 2026 photography trend summary emphasizes authenticity, narrative-driven images, analog popularity, AI as workflow efficiency, and identity-driven photography: https://petapixel.com/2026/01/22/the-top-five-photography-trends-of-2026/
+- LensCulture Portrait Awards 2026 show contemporary portrait direction around identity, lived experience, history, tenderness, and the boundary between documentary and invention: https://www.lensculture.com/photo-competitions/portrait-awards/2026/winners
+- LensCulture's FAQ notes that AI-modified original photography should disclose the modification scope when context requires it: https://www.lensculture.com/competitions/ap2026/faq
+- LabKorner's 2026 trend note points to authenticity, series-based storytelling, physical/print image revival, and proximity over exoticism: https://en.labkorner.com/blog/1682-the-trends-that-will-shape-photography-in-2026
+
+## New 2026 Archetype Translation
+
+- Real candid and mobile-first signals -> `authentic-mobile-candid`.
+- Film, analog, and memory signals -> `imperfect-film-memory`.
+- Cinema-feed and movie-language signals -> `cinematic-story-frame`.
+- Identity and contemporary portrait signals -> `identity-editorial-portrait`.
+- Series/storytelling signals -> `narrative-photo-series`.
+- Multisensory and material-detail signals -> `tactile-sensory-product`.
+- AI-assisted campaign realism signals -> `hyperreal-ai-campaign`.
+- Scrapbook and journal social formats -> `scrapbook-journal-collage`.
+- Motion effects on still photos -> `motion-still-energy`.
+- Character/toy/poster social formats -> `playful-character-poster`.
